@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://expense-tracker-api-ni8w.onrender.com/api/:path*"
+      "destination": "https://expense-tracker-api-q0jr.onrender.com/api/:path*"
     }
   ]
 }
