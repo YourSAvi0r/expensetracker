@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.log

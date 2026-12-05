@@ -1,0 +1,12 @@
+.git
+.github
+.idea
+.vscode
+.env
+.env.*
+target
+docs
+postman
+*.sql
+README.md
+DEPLOYMENT.md
